@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <p id="result"></p>
+<script>
+var myOBJ = { 
+    name: "Madesh",
+    age: 12,
+    grade: 7,
+    class: ["Maths" , "chemistry"]
+
+};
+var myJSON = JSON.stringify(myOBJ);
+var newOBJ = JSON.parse(myJSON);
+document.getElementById("result").innerHTML = newOBJ.class;
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
